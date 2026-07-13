@@ -1,0 +1,9 @@
+# Robots.txt for Prathamesh Agalave Portfolio
+User-agent: *
+Allow: /
+
+# Exclude unnecessary private directories (if any are added)
+Disallow: /api/
+Disallow: /admin/
+
+Sitemap: https://prathameshagalave.vercel.app/sitemap.xml

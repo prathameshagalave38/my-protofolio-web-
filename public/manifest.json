@@ -1,0 +1,22 @@
+{
+  "short_name": "Prathamesh CV",
+  "name": "Prathamesh Agalave - Personal Portfolio",
+  "description": "Full Stack developer portfolio exhibiting projects, certifications, and expertise metrics of Prathamesh Agalave.",
+  "icons": [
+    {
+      "src": "/favicon/favicon-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/favicon/favicon-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#030712",
+  "theme_color": "#38bdf8",
+  "display": "standalone",
+  "orientation": "portrait"
+}
