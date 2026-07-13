@@ -66,3 +66,15 @@ export const featuredSkills = [
   { name: 'Vercel', category: 'Cloud', level: 'Advanced', description: 'Serverless hosting optimized for fast client-side web static previews.', projectsCount: 5, icon: 'CloudLightning' },
   { name: 'Google Gemini', category: 'AI', level: 'Advanced', description: 'Connecting high-speed multimodal reasoning, system prompts, and media processing.', projectsCount: 3, icon: 'BrainCircuit' }
 ];
+
+export const learningRoadmap = [
+  { id: 1, title: 'Python Mastery', target: 'Deep AI Algorithms', description: 'Advanced mathematical structures, statistical profiling, and customized local models.' },
+  { id: 2, title: 'Advanced React', target: 'Architecture & Render Tuning', description: 'Mastering concurrent rendering, server components, SEO caching, and memory leak analysis.' },
+  { id: 3, title: 'FastAPI Ecosystem', target: 'Enterprise REST standards', description: 'Asynchronous dependency injections, background workers, and automated test coverages.' },
+  { id: 4, title: 'Cloud Computing', target: 'Infrastructure Operations', description: 'Understanding virtual machine orchestration, virtual networks, and scalable firewalls.' },
+  { id: 5, title: 'Docker', target: 'Container Portability', description: 'Isolating operating systems, writing minimal multi-stage Dockerfiles, and managing volumes.' },
+  { id: 6, title: 'System Design', target: 'Scalable Architecture', description: 'Monolithic vs microservice partitions, message queues, memory caching layers, and load balancers.' },
+  { id: 7, title: 'Artificial Intelligence', target: 'Intelligent System Layers', description: 'Building custom fine-tuned transformer networks and designing Retrieval Augmented Generation (RAG).' },
+  { id: 8, title: 'Full Stack AI Engineering', target: 'Unified Intelligence', description: 'Developing web portals governed by autonomous multi-agent task networks.' }
+];
+
