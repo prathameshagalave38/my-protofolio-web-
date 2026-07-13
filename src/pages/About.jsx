@@ -83,7 +83,7 @@ export default function About() {
   };
 
   return (
-    <div className="min-h-screen bg-slate-950 text-slate-100 selection:bg-sky-500/30 selection:text-sky-300">
+    <div className="min-h-screen bg-transparent text-slate-800 dark:text-slate-100 selection:bg-sky-500/30 selection:text-sky-300">
       <Helmet>
         <title>{t('nav.about')} | Prathamesh Agalave</title>
         <meta name="description" content="Explore Prathamesh Agalave's journey, professional skills, timeline of achievements, educational roadmap, and future goals." />

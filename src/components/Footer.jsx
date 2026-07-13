@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom';
 import { useLanguage } from '../context/LanguageContext';
 import { navigationLinks } from '../data/navigation';
 import SocialIcons from './SocialIcons';
+import VisitorCounter from './VisitorCounter';
 
 /**
  * Reusable layout Footer component
@@ -110,12 +111,15 @@ export default function Footer() {
 
         {/* Footer Bottom Note */}
         <div className="pt-6 flex flex-col sm:flex-row justify-between items-center text-[10px] font-mono text-slate-600 gap-4">
-          <div>
-            &copy; {currentYear} <span className="text-slate-500 font-medium">Prathamesh Agalave</span>. All rights reserved.
+          <div className="space-y-1">
+            <div>
+              &copy; {currentYear} <span className="text-slate-500 font-medium">Prathamesh Agalave</span>. All rights reserved.
+            </div>
+            <div className="flex items-center gap-1.5 text-center sm:text-left">
+              <span>{t('global.footerText') || 'Designed & Developed by Prathamesh Agalave'}</span>
+            </div>
           </div>
-          <div className="flex items-center gap-1.5 text-center sm:text-right">
-            <span>{t('global.footerText') || 'Designed & Developed by Prathamesh Agalave'}</span>
-          </div>
+          <VisitorCounter />
         </div>
 
       </div>

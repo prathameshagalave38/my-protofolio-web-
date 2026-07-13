@@ -99,6 +99,19 @@ export const translations = {
     'home.cta.desc': 'I am currently looking for internship and junior developer opportunities. If you have an exciting project or want to connect, feel free to reach out!',
     'home.cta.btnContact': 'Contact Me',
     'home.cta.btnResume': 'Download Resume',
+
+    // Visitor Counter
+    'visitor.total': 'Total Visitors',
+    'visitor.today': "Today's Visitors",
+
+    // AI Chatbot
+    'chatbot.title': 'Ask About Prathamesh',
+    'chatbot.welcome': "Hello! I am Prathamesh's Assistant. Ask me anything about his projects, skills, education, or contact details!",
+    'chatbot.inputPlaceholder': 'Type a message...',
+    'chatbot.suggest1': 'Tell me about Prathamesh',
+    'chatbot.suggest2': 'What is his tech stack?',
+    'chatbot.suggest3': 'Show me his projects',
+    'chatbot.suggest4': 'How can I contact him?',
   },
   mr: {
     // Navigation
@@ -196,5 +209,18 @@ export const translations = {
     'home.cta.desc': 'मी सध्या इंटर्नशिप आणि ज्युनिअर डेव्हलपरच्या संधी शोधत आहे. जर तुमच्याकडे एखादा रोमांचक प्रकल्प असेल किंवा तुम्हाला जोडायचे असेल तर नक्की संपर्क साधा!',
     'home.cta.btnContact': 'माझ्याशी संपर्क साधा',
     'home.cta.btnResume': 'बायोडाटा डाउनलोड करा',
+
+    // Visitor Counter
+    'visitor.total': 'एकूण भेट देणारे',
+    'visitor.today': 'आज भेट देणारे',
+
+    // AI Chatbot
+    'chatbot.title': 'प्रथमेशबद्दल विचारा',
+    'chatbot.welcome': "नमस्कार! मी प्रथमेशचा सहाय्यक आहे. मला त्याच्या प्रोजेक्ट्स, स्किल्स, शिक्षण किंवा संपर्क तपशीलांबद्दल काहीही विचारा!",
+    'chatbot.inputPlaceholder': 'संदेश टाइप करा...',
+    'chatbot.suggest1': 'प्रथमेशबद्दल सांगा',
+    'chatbot.suggest2': 'त्याचे टेक स्टॅक काय आहे?',
+    'chatbot.suggest3': 'त्याचे प्रकल्प दाखवा',
+    'chatbot.suggest4': 'त्याच्याशी संपर्क कसा साधायचा?',
   }
 };

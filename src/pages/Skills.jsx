@@ -163,7 +163,7 @@ export default function Skills() {
   };
 
   return (
-    <div className="min-h-screen bg-slate-950 text-slate-100 selection:bg-sky-500/30 selection:text-sky-300 pb-20">
+    <div className="min-h-screen bg-transparent text-slate-800 dark:text-slate-100 selection:bg-sky-500/30 selection:text-sky-300 pb-20">
       <Helmet>
         <title>{t('nav.skills')} | Prathamesh Agalave</title>
         <meta name="description" content="Explore Prathamesh Agalave's comprehensive technical stack, encompassing Python programming, FastAPI server routing, React SPAs, and Generative AI prompt engineering." />

@@ -19,6 +19,7 @@ const Certificates = lazy(() => import('./pages/Certificates'));
 const Resume = lazy(() => import('./pages/Resume'));
 const GitHub = lazy(() => import('./pages/GitHub'));
 const Blog = lazy(() => import('./pages/Blog'));
+const BlogDetails = lazy(() => import('./pages/BlogDetails'));
 const Contact = lazy(() => import('./pages/Contact'));
 const NotFound = lazy(() => import('./pages/NotFound'));
 
@@ -61,6 +62,7 @@ export default function App() {
                   <Route path="/resume" element={<PageTransition><Resume /></PageTransition>} />
                   <Route path="/github" element={<PageTransition><GitHub /></PageTransition>} />
                   <Route path="/blog" element={<PageTransition><Blog /></PageTransition>} />
+                  <Route path="/blog/:slug" element={<PageTransition><BlogDetails /></PageTransition>} />
                   <Route path="/contact" element={<PageTransition><Contact /></PageTransition>} />
                   <Route path="*" element={<PageTransition><NotFound /></PageTransition>} />
                 </Routes>

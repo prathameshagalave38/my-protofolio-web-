@@ -77,6 +77,20 @@ export default function BlogCard({ post, index = 0 }) {
           <p className="text-xs sm:text-[13px] font-mono text-slate-400 leading-relaxed group-hover:text-slate-300 transition-colors duration-300 line-clamp-3">
             {post.shortDescription}
           </p>
+
+          {/* Post Tags */}
+          {post.tags && post.tags.length > 0 && (
+            <div className="flex flex-wrap gap-1.5 pt-1">
+              {post.tags.map(tag => (
+                <span 
+                  key={tag}
+                  className="text-[9px] font-mono bg-slate-950/60 border border-slate-900 px-2 py-0.5 rounded text-slate-400 hover:text-indigo-400 hover:border-indigo-500/20 transition-all select-none"
+                >
+                  #{tag}
+                </span>
+              ))}
+            </div>
+          )}
         </div>
       </div>
 

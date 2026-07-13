@@ -63,7 +63,7 @@ export default function Home() {
   };
 
   return (
-    <div className="w-full relative min-h-screen bg-slate-950 text-slate-100 flex flex-col overflow-x-hidden">
+    <div className="w-full relative min-h-screen bg-transparent text-slate-800 dark:text-slate-100 flex flex-col overflow-x-hidden">
       <Helmet>
         <title>{t('home.heroTitle')} | Personal Portfolio</title>
         <meta name="description" content={t('home.heroDesc')} />

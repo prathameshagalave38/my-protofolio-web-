@@ -185,7 +185,7 @@ export default function ProjectDetails() {
   const resumeFileName = resumeData?.downloadDetails?.fileName || 'Prathamesh_Agalave_Resume.pdf';
 
   return (
-    <div className="relative min-h-screen text-slate-100 overflow-hidden">
+    <div className="relative min-h-screen text-slate-800 dark:text-slate-100 overflow-hidden">
       {/* Search & Theme Optimized Radial Glow mesh */}
       <GradientBackground />
 

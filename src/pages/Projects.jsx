@@ -323,7 +323,7 @@ export default function Projects() {
   const resumeFileName = resumeData?.downloadDetails?.fileName || 'Prathamesh_Agalave_Resume.pdf';
 
   return (
-    <div className="relative min-h-screen text-slate-100 overflow-hidden">
+    <div className="relative min-h-screen text-slate-800 dark:text-slate-100 overflow-hidden">
       {/* Dynamic theme-support gradients background mesh */}
       <GradientBackground />
 

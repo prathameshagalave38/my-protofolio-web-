@@ -25,6 +25,7 @@
     "react-helmet-async": "^3.0.0",
     "react-hook-form": "^7.81.0",
     "react-hot-toast": "^2.6.0",
+    "react-markdown": "^10.1.0",
     "react-router-dom": "^7.18.1",
     "react-type-animation": "^3.2.0",
     "three": "^0.185.1",

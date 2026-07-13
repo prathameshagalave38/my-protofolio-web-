@@ -39,7 +39,7 @@ export default function Education() {
   const currentEdu = educationData[0] || {};
 
   return (
-    <div className="min-h-screen bg-slate-950 text-slate-100 selection:bg-sky-500/30 selection:text-sky-300 pb-20">
+    <div className="min-h-screen bg-transparent text-slate-800 dark:text-slate-100 selection:bg-sky-500/30 selection:text-sky-300 pb-20">
       <Helmet>
         <title>{t('nav.education')} | Prathamesh Agalave</title>
         <meta name="description" content="Explore Prathamesh Agalave's academic history, including his Diploma in Computer Engineering at Gramin Technical and Management Campus." />

@@ -6,10 +6,16 @@ import ParticleBackground from '../components/ParticleBackground';
 import GradientBackground from '../components/GradientBackground';
 import ScrollToTop from '../components/ScrollToTop';
 import Breadcrumbs from '../components/Breadcrumbs';
+import ScrollProgress from '../components/ScrollProgress';
+import BackToTop from '../components/BackToTop';
+import Chatbot from '../components/Chatbot';
 
 export default function Layout({ children }) {
   return (
-    <div className="relative min-h-screen flex flex-col bg-slate-950 text-slate-100 transition-colors duration-350">
+    <div className="relative min-h-screen flex flex-col bg-transparent text-slate-800 dark:text-slate-100 transition-colors duration-300">
+      {/* Scroll Progress Indicator */}
+      <ScrollProgress />
+
       {/* Scroll Management */}
       <ScrollToTop />
 
@@ -40,9 +46,16 @@ export default function Layout({ children }) {
         {children}
       </main>
 
+      {/* Floating AI Chatbot Widget */}
+      <Chatbot />
+
+      {/* Back To Top Button */}
+      <BackToTop />
+
       {/* Footer Layer */}
       <Footer />
     </div>
   );
 }
+
 
