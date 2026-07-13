@@ -31,7 +31,7 @@ export const resumeData = {
     }
   ],
   downloadDetails: {
-    filePath: '/resume/resume.pdf',
+    filePath: '/resume/resume-placeholder.pdf',
     fileName: 'Prathamesh_Agalave_Resume.pdf',
     fileSize: '240 KB',
     lastUpdated: 'July 2026',
